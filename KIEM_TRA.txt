@@ -1,0 +1,10 @@
+KIỂM TRA TĨNH
+- Đọc được ZIP nguồn và tìm đúng blog.xhtml.
+- Tài nguyên nền Sweet Home đã có trong project:
+  web/resources/images/home/sweet-home-sky-blue.png
+- XML blog.xhtml sau chỉnh sửa: PASS (đã parse XML).
+- Nội dung các section, card bài viết, link và JS lọc bài viết được giữ nguyên.
+- Chỉ có blog.xhtml trong bản vá; không sửa basePage.xhtml hay file CSS dùng chung.
+
+LƯU Ý:
+Đây là kiểm tra tĩnh source. Chưa thể chạy GlassFish/NetBeans của máy người dùng trong môi trường này.

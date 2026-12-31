@@ -1,0 +1,25 @@
+SWEET.HOME - KHÔI PHỤC NỀN SKY BLUE CÓ MÂY CHO TOÀN BỘ BLOG
+
+Nguyên nhân:
+- Bản chỉnh typography trước đó không giữ được lớp nền sky ở cấp document.
+- Lớp nền trước đây dựa vào JavaScript gắn class sau khi tải trang, nên dễ bị CSS nền kem của template ghi đè.
+
+Cách sửa:
+- Gắn class sh-blog-view trực tiếp từ JSF vào body chỉ khi viewId là /Template/Blog/blog.xhtml.
+- Đặt lại nền sky blue bằng đúng ảnh dùng chung của trang chủ:
+  /resources/images/home/sweet-home-sky-blue.png
+- Cho header, wrapper, nội dung Blog và footer trong suốt để nền mây liên tục từ đầu đến cuối.
+- Không thay đổi nền hay giao diện các trang khác.
+
+Cài đặt:
+1. Giải nén ZIP.
+2. Chép đè:
+   Sweet_Home_-war/web/Template/Blog/blog.xhtml
+   Sweet_Home_-war/web/Template/basePage.xhtml
+3. Clean and Build project Sweet_Home_-war.
+4. Redeploy trên GlassFish.
+5. Mở /Template/Blog/blog.xhtml và nhấn Ctrl+Shift+R.
+
+Kiểm tra:
+- Hai file XML đã được kiểm tra well-formed.
+- Chưa thể chạy trực tiếp ứng dụng GlassFish/database trong môi trường này.

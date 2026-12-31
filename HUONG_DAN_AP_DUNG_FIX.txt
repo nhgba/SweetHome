@@ -1,0 +1,14 @@
+SWEET.HOME - PATCH GIAO DIEN ADMIN BAT DONG SAN v2 FIXED
+
+Ban nay sua loi XML parsing o dong @import CSS:
+- Trong file XHTML, dau & cua URL Google Fonts phai viet thanh &amp;.
+- Da sua dong URL font trong tat ca cac file XHTML cua patch.
+
+Ap dung:
+1. Giai nen ZIP nay.
+2. Chep 5 file trong Sweet_Home_-war/web/Template/customer-admin/ vao dung thu muc source.
+3. Clean and Build project Sweet_Home_-war.
+4. Redeploy tren GlassFish.
+5. Mo lai real-estate-posting.xhtml va Ctrl+F5.
+
+Chi sua ky tu escape XML trong CSS @import, khong thay doi JSF action hay business logic.
